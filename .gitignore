@@ -13,3 +13,5 @@ erl_crash.dump
 *.db
 Documentation/
 *.sqlite
+config.bat
+node_modules
